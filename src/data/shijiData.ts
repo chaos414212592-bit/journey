@@ -1,3 +1,12 @@
+import endingTaishigongImg from '../assets/ending_taishigong.jpg';
+import eraFiveEmperorsImg from '../assets/era_five_emperors.jpg';
+import eraHanShijiImg from '../assets/era_han_shiji.jpg';
+import eraQinChuImg from '../assets/era_qin_chu.jpg';
+import eraSpringAutumnImg from '../assets/era_spring_autumn.jpg';
+import eraWarringStatesImg from '../assets/era_warring_states.jpg';
+import eraXiaShangImg from '../assets/era_xia_shang.jpg';
+import eraZhouImg from '../assets/era_zhou.jpg';
+import titleScrollImg from '../assets/journey_scroll.jpg';
 import type {
   DimensionMeta,
   Ending,
@@ -5,6 +14,9 @@ import type {
   HistoricalEvent,
   Relic,
 } from '../types/game';
+
+export const TITLE_SCROLL_IMAGE = titleScrollImg;
+export const ENDING_SCROLL_IMAGE = endingTaishigongImg;
 
 export const DIMENSIONS: DimensionMeta[] = [
   {
@@ -45,7 +57,10 @@ export const ERAS: EraMeta[] = [
     shijiSection: '《史记·五帝本纪第一》',
     periodLabel: '约前27世纪 — 前21世纪',
     summary: '远古晨雾初散，篝火照亮阪泉与涿鹿；先民观星授时，尧舜于茅茨土阶间开启天下为公的记忆。',
-    accentHex: '#8b5e34',
+    accentHex: '#b85d19',
+    themeLabel: '玄黄晨曦',
+    bannerImage: eraFiveEmperorsImg,
+    particleMode: 'embers_dawn',
   },
   {
     id: 'xia_shang',
@@ -54,7 +69,10 @@ export const ERAS: EraMeta[] = [
     shijiSection: '《夏本纪第二 · 殷本纪第三》',
     periodLabel: '约前2070年 — 前1046年',
     summary: '大禹疏川导河，九鼎初铸而家天下立；成汤网开三面，殷人于龟甲烈焰间叩问鬼神与天命。',
-    accentHex: '#3d6b5e',
+    accentHex: '#1f6f5c',
+    themeLabel: '吉金石绿',
+    bannerImage: eraXiaShangImg,
+    particleMode: 'bronze_sparks',
   },
   {
     id: 'zhou',
@@ -63,7 +81,10 @@ export const ERAS: EraMeta[] = [
     shijiSection: '《周本纪第四 · 鲁周公世家》',
     periodLabel: '前1046年 — 前771年',
     summary: '牧野鹰扬后，周公制礼作乐；共和元年开启中国信史确切纪年，直至骊山烽火映照宗周落日。',
-    accentHex: '#7a5230',
+    accentHex: '#2f5c6e',
+    themeLabel: '天青礼玉',
+    bannerImage: eraZhouImg,
+    particleMode: 'jade_motes',
   },
   {
     id: 'spring_autumn',
@@ -72,7 +93,10 @@ export const ERAS: EraMeta[] = [
     shijiSection: '《齐太公 · 孔子 · 越王勾践世家》',
     periodLabel: '前770年 — 前453年',
     summary: '王纲解纽而诸侯争霸，管仲尊王攘夷，孔子于乱世风雨中弦歌不辍，勾践苦胆燃起会稽残火。',
-    accentHex: '#4b6548',
+    accentHex: '#3b6647',
+    themeLabel: '烟雨竹青',
+    bannerImage: eraSpringAutumnImg,
+    particleMode: 'rain_leaves',
   },
   {
     id: 'warring_states',
@@ -81,7 +105,10 @@ export const ERAS: EraMeta[] = [
     shijiSection: '《商君 · 苏秦 · 廉颇蔺相如 · 刺客列传》',
     periodLabel: '前453年 — 前221年',
     summary: '铁犁与强弩改写山河，商君立木变法，纵横家掉舌千里，长平血冷之后，易水寒风送别孤勇刺客。',
-    accentHex: '#7d3f32',
+    accentHex: '#a62620',
+    themeLabel: '寒铁绯霞',
+    bannerImage: eraWarringStatesImg,
+    particleMode: 'reed_frost',
   },
   {
     id: 'qin_chu',
@@ -90,7 +117,10 @@ export const ERAS: EraMeta[] = [
     shijiSection: '《秦始皇本纪 · 陈涉世家 · 项羽本纪》',
     periodLabel: '前221年 — 前206年',
     summary: '六王毕而四海一，书同文亦伴挟书酷律；大泽乡夜雨惊雷突起，巨鹿渡口破釜沉舟震动天下。',
-    accentHex: '#5c3c38',
+    accentHex: '#d9822b',
+    themeLabel: '骊黑劫火',
+    bannerImage: eraQinChuImg,
+    particleMode: 'storm_fire',
   },
   {
     id: 'han_shiji',
@@ -99,7 +129,10 @@ export const ERAS: EraMeta[] = [
     shijiSection: '《项羽本纪 · 高祖本纪 · 太史公自序》',
     periodLabel: '前206年 — 前91年',
     summary: '鸿门玉玦与乌江楚歌落幕，长安约法三章归于休养；兰台孤灯下，你将三千年行囊交付太史令司马迁。',
-    accentHex: '#9c2f2b',
+    accentHex: '#b8352a',
+    themeLabel: '兰台星汉',
+    bannerImage: eraHanShijiImg,
+    particleMode: 'star_lanterns',
   },
 ];
 

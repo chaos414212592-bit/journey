@@ -19,6 +19,15 @@ export interface DimensionMeta {
   highWarn: string;
 }
 
+export type ParticleMode =
+  | 'embers_dawn'
+  | 'bronze_sparks'
+  | 'jade_motes'
+  | 'rain_leaves'
+  | 'reed_frost'
+  | 'storm_fire'
+  | 'star_lanterns';
+
 export interface EraMeta {
   id: EraId;
   scrollNumber: string;
@@ -27,6 +36,9 @@ export interface EraMeta {
   periodLabel: string;
   summary: string;
   accentHex: string;
+  themeLabel: string;
+  bannerImage: string;
+  particleMode: ParticleMode;
 }
 
 export interface Relic {
